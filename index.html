@@ -1,0 +1,411 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<!-- Meta Pixel base code (PageView) -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1719892042380413');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel base code -->
+</head><body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1719892042380413&ev=PageView&noscript=1" alt=""></noscript>
+<title>Which Homeschool Mama Are You? (Copy)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Mulish:wght@400;600;700&display=swap">
+<style>
+/* Layout: one narrow column, a rounded card holds each screen */
+:root {
+  --burgundy: #6E1F31;
+  --burgundy-deep: #4E1422;
+  --beige: #F3EADF;
+  --beige-dark: #E6D6C4;
+  --rose: #E7B3B6;
+  --rose-soft: #F7E1E1;
+  --ink: #2E1A1F;
+  --muted: #7A5E62;
+  --card: #FFFBF6;
+  --line: #E2CFC2;
+  --on-accent: #FFF7F2;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Mulish", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --burgundy: #E7B3B6; --burgundy-deep: #F3C9CB; --beige: #1F1215; --beige-dark: #2C191E;
+    --rose: #B65A6A; --rose-soft: #3A2228; --ink: #F5E8E2; --muted: #C7A9AC;
+    --card: #2A171C; --line: #44292F; --on-accent: #2A0E15; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --burgundy: #E7B3B6; --burgundy-deep: #F3C9CB; --beige: #1F1215; --beige-dark: #2C191E;
+  --rose: #B65A6A; --rose-soft: #3A2228; --ink: #F5E8E2; --muted: #C7A9AC;
+  --card: #2A171C; --line: #44292F; --on-accent: #2A0E15; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--beige);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 2rem 16px 3rem;
+  min-height: 100%;
+}
+.wrap { max-width: 36rem; margin: 0 auto; display: flex; flex-direction: column; gap: 1.25rem; }
+.brand {
+  text-align: center; font-family: var(--font-display); font-style: italic;
+  color: var(--burgundy); font-size: 1rem; letter-spacing: 0.01em;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  padding: 2.5rem clamp(1.25rem, 5vw, 2.75rem) 2.25rem;
+  position: relative;
+  overflow: hidden;
+}
+.screen { display: flex; flex-direction: column; gap: 1.1rem; position: relative; }
+.eyebrow {
+  text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.75rem;
+  font-weight: 700; color: var(--muted); text-align: center;
+}
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; color: var(--burgundy); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: clamp(2.1rem, 7vw, 2.9rem); text-align: center; }
+h1 em { font-weight: 400; }
+h2 { font-size: clamp(1.45rem, 4.6vw, 1.8rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+.lead { text-align: center; color: var(--ink); font-size: 1.05rem; max-width: 30rem; margin: 0 auto; }
+.meta { text-align: center; color: var(--muted); font-size: 0.85rem; }
+.btn {
+  appearance: none; border: none; cursor: pointer;
+  font-family: var(--font-body); font-weight: 700; font-size: 1rem;
+  background: var(--burgundy); color: var(--on-accent);
+  padding: 0.95rem 1.6rem; border-radius: 999px; text-decoration: none;
+  display: inline-flex; justify-content: center; align-items: center;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn:hover { background: var(--burgundy-deep); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible, .opt:focus-visible, .back:focus-visible, input:focus-visible {
+  outline: 3px solid var(--rose); outline-offset: 3px;
+}
+.btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+.center { display: flex; justify-content: center; }
+
+/* progress */
+.progress { display: flex; align-items: center; gap: 0.75rem; }
+.dots { display: flex; gap: 0.35rem; flex: 1; }
+.dots span { height: 4px; flex: 1; border-radius: 4px; background: var(--beige-dark); transition: background 0.3s; }
+.dots span.on { background: var(--burgundy); }
+.count { font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.opts { display: flex; flex-direction: column; gap: 0.65rem; }
+.opt {
+  appearance: none; text-align: left; cursor: pointer;
+  font-family: var(--font-body); font-size: 0.98rem; color: var(--ink); line-height: 1.45;
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 0.9rem;
+  padding: 0.9rem 1rem; display: flex; gap: 0.8rem; align-items: flex-start;
+  transition: border-color 0.2s, background 0.2s;
+}
+.opt:hover { border-color: var(--rose); background: var(--rose-soft); }
+.opt.picked { border-color: var(--burgundy); background: var(--rose-soft); }
+.opt .key {
+  flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%;
+  border: 1.5px solid var(--rose); color: var(--burgundy);
+  font-family: var(--font-display); font-size: 0.9rem; display: grid; place-items: center;
+}
+.opt.picked .key { background: var(--burgundy); border-color: var(--burgundy); color: var(--on-accent); }
+.opt span:last-child { min-width: 0; }
+.back {
+  appearance: none; background: none; border: none; cursor: pointer; align-self: flex-start;
+  color: var(--muted); font-family: var(--font-body); font-size: 0.9rem; padding: 0.25rem 0;
+}
+.back:hover { color: var(--burgundy); }
+
+/* form */
+.field { display: flex; flex-direction: column; gap: 0.35rem; }
+label { font-weight: 700; font-size: 0.9rem; }
+input {
+  font-family: var(--font-body); font-size: 1rem; color: var(--ink);
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 0.75rem;
+  padding: 0.85rem 1rem; width: 100%;
+}
+.err { color: var(--burgundy); font-size: 0.85rem; min-height: 1.2em; }
+.fine { font-size: 0.8rem; color: var(--muted); text-align: center; }
+
+/* result */
+.type-name { font-size: clamp(2rem, 7vw, 2.6rem); text-align: center; }
+.result-head { display: flex; flex-direction: column; gap: 0.6rem; text-align: center; }
+.result-head .sub { font-family: var(--font-display); font-style: italic; font-size: 1.15rem; color: var(--ink); }
+.block { display: flex; flex-direction: column; gap: 0.5rem; }
+.block h3 { font-size: 1.05rem; }
+.divider { height: 1px; background: var(--line); margin: 0.4rem 0; }
+.offer {
+  background: var(--burgundy); color: var(--on-accent);
+  border-radius: 1.25rem; padding: 1.75rem clamp(1.25rem, 5vw, 2rem);
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.offer h2, .offer h3 { color: var(--on-accent); }
+.offer .eyebrow { color: var(--rose); text-align: left; }
+:root[data-theme="dark"] .offer .eyebrow { color: var(--burgundy-deep); }
+.offer-img { background: #F7E1E1; border-radius: 1rem; padding: 0.5rem; }
+.offer-img svg { display: block; width: 100%; height: auto; }
+.offer ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+.offer li { display: flex; gap: 0.6rem; }
+.offer li::before { content: ""; flex: none; width: 0.5rem; height: 0.5rem; margin-top: 0.55rem; border-radius: 50%; background: var(--rose); }
+.price { display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+.price strong { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; line-height: 1.25; }
+.offer .btn { background: var(--on-accent); color: var(--burgundy); }
+.offer .btn:hover { background: var(--rose-soft); }
+.restart { text-align: center; }
+.restart button { appearance: none; background: none; border: none; color: var(--muted); text-decoration: underline; cursor: pointer; font-family: var(--font-body); font-size: 0.9rem; }
+
+.fade { animation: rise 0.35s ease both; }
+@keyframes rise { from { opacity: 0.2; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .fade { animation: none; } * { transition: none !important; } }
+@media (max-width: 420px) { .card { padding-top: 2rem; } }
+</style>
+
+<div class="wrap">
+  <div class="brand">The Beginner Homeschooling Muslim Mama</div>
+  <main class="card" id="card" aria-live="polite"></main>
+</div>
+
+<script>
+/* ---------- EDIT THESE ---------- */
+const TRIAL_URL = "#"; // paste your 7-day free trial checkout link here
+
+/* ---------- QUIZ CONTENT ---------- */
+const QUESTIONS = [
+  { q: "When you picture your first week of homeschooling, what comes to mind first?",
+    a: [["A", "Tabs open everywhere, saved curricula and Pinterest boards, and no idea where to start"],
+        ["B", "Wondering what my family and friends will say when they find out"],
+        ["C", "How I'll fit lessons in between cooking, cleaning and the little ones"],
+        ["D", "Qur'an time and stories of the Prophets ﷺ, and wondering how maths and reading fit around that"]] },
+  { q: "How many homeschool resources have you saved, bought or bookmarked so far?",
+    a: [["A", "Honestly? Too many to count"],
+        ["B", "A few, and I keep second-guessing whether they're the right ones"],
+        ["C", "Some. I just haven't had the time to open them"],
+        ["D", "Mostly Islamic studies material. I'm less sure about the academic side"]] },
+  { q: "Someone asks you, \"So why are you homeschooling?\" How do you feel?",
+    a: [["A", "I start explaining every method I've been reading about"],
+        ["B", "My heart sinks a little. I worry they think I'm making a mistake"],
+        ["C", "Tired. I don't have the energy to explain myself right now"],
+        ["D", "Clear. I want my children raised upon their deen. I just need the how"]] },
+  { q: "What does a typical day look like for you right now?",
+    a: [["A", "I plan a lot, and the plan rarely survives the morning"],
+        ["B", "Fairly calm, but I'm anxious about getting it wrong"],
+        ["C", "Full. Home, husband, children, and I'm running on empty by Asr"],
+        ["D", "Built around salah, and I'd love for learning to flow around it too"]] },
+  { q: "What is your biggest worry about homeschooling?",
+    a: [["A", "Choosing the wrong curriculum and wasting time and money"],
+        ["B", "My children falling behind and people saying I told you so"],
+        ["C", "Starting strong and having it all fall apart in a month"],
+        ["D", "My children being strong in dunya subjects and weak in their deen, or the other way around"]] },
+  { q: "If someone handed you a ready-made plan tomorrow, what would you want it to do for you?",
+    a: [["A", "Tell me exactly what to use and what to ignore"],
+        ["B", "Give me confidence that I'm doing it properly"],
+        ["C", "Fit into short pockets of time through my day"],
+        ["D", "Weave Qur'an, du'a and Islamic manners into everyday lessons"]] },
+  { q: "What would tell you that homeschooling is working, inshallah?",
+    a: [["A", "Having one simple system that I actually stick to"],
+        ["B", "My children thriving, and me feeling at peace with my decision"],
+        ["C", "Getting through our lessons without burning out"],
+        ["D", "Hearing my children recite and speak about Allah with love"]] }
+];
+
+const RESULTS = {
+  A: { name: "The Resource Collector",
+       sub: "You've done the research. Now it needs a home.",
+       body: "You've saved the curricula, joined the groups and read the blog posts. Your heart is fully in this, and you're more prepared than you realise. The trouble is that everything is sitting in tabs and folders with nothing tying it together, so every morning starts with deciding what to do. That daily decision-making is what wears you down.",
+       need: "One simple system that tells you what to use each day, so your children learn with consistency and you stop starting from scratch every week." },
+  B: { name: "The Hesitant Starter",
+       sub: "Your intention is sound. Let's build your confidence.",
+       body: "You chose homeschooling for a reason, and that reason came from wanting the best for your children's deen and their future. The doubt creeps in when others question you, or when you compare yourself to moms who seem to have it all figured out. Most of them started exactly where you are now.",
+       need: "A clear plan you can trust, so you show up each day knowing your children are learning and growing, whatever anyone else says." },
+  C: { name: "The Stretched Mama",
+       sub: "Homeschooling can fit into the life you already have.",
+       body: "Between your home, your husband, your little ones and your own ibadah, your days are already full. You've probably wondered whether homeschooling is realistic for a mom like you. It is, when lessons are short, planned ahead and built around your real routine.",
+       need: "A gentle rhythm with short learning blocks that slot in between meals, naps and salah, so learning happens without you running on empty." },
+  D: { name: "The Deen-First Dreamer",
+       sub: "Your vision is clear. Let's give it structure.",
+       body: "You know exactly why you're doing this. You want children who love Allah, know their Qur'an and carry good character into the world. What feels uncertain is how to bring that together with reading, writing and maths so that neither side gets squeezed out.",
+       need: "A system where Qur'an, du'a and Islamic manners are woven into everyday lessons, so deen and academics grow together in your home." }
+};
+
+/* ---------- APP ---------- */
+const card = document.getElementById("card");
+const state = { i: 0, answers: [], name: "", email: "" };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+
+function show(html) {
+  card.innerHTML = `<div class="screen fade">${html}</div>`;
+  const focusEl = card.querySelector("[data-focus]");
+  if (focusEl) focusEl.focus({ preventScroll: true });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function intro() {
+  show(`
+    <p class="eyebrow">For Muslim moms starting homeschool</p>
+    <h1>Which homeschool mama <em>are you?</em></h1>
+    <p class="lead">Find out what's really holding you back from starting, and the simple next step that fits your family, your schedule and your deen.</p>
+    <div class="center"><button class="btn" id="start">Start the quiz</button></div>
+    <p class="meta">7 questions &middot; about 2 minutes</p>
+  `);
+  document.getElementById("start").onclick = () => { state.i = 0; state.answers = []; question(); };
+}
+
+function question() {
+  const Q = QUESTIONS[state.i];
+  const total = QUESTIONS.length;
+  const dots = QUESTIONS.map((_, k) => `<span class="${k <= state.i ? "on" : ""}"></span>`).join("");
+  const keys = ["a", "b", "c", "d"];
+  show(`
+    <div class="progress"><div class="dots" aria-hidden="true">${dots}</div><span class="count">Question ${state.i + 1} of ${total}</span></div>
+    <h2 tabindex="-1" data-focus>${esc(Q.q)}</h2>
+    <div class="opts" role="group" aria-label="Answers">
+      ${Q.a.map(([t, text], k) => `<button class="opt${state.answers[state.i] === t ? " picked" : ""}" data-t="${t}"><span class="key">${keys[k]}</span><span>${esc(text)}</span></button>`).join("")}
+    </div>
+    ${state.i > 0 ? `<button class="back" id="back">&larr; Previous question</button>` : ""}
+  `);
+  card.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+    b.classList.add("picked");
+    state.answers[state.i] = b.dataset.t;
+    setTimeout(() => { if (state.i < total - 1) { state.i++; question(); } else { gate(); } }, 220);
+  });
+  const back = document.getElementById("back");
+  if (back) back.onclick = () => { state.i--; question(); };
+}
+
+function gate() {
+  show(`
+    <p class="eyebrow">Your result is ready</p>
+    <h2 style="text-align:center" tabindex="-1" data-focus>Where should I send your homeschool mama type?</h2>
+    <p class="lead">Pop in your details to see your result, plus the first step to setting up your Freedom Learning Plan in 5 days.</p>
+    <form id="f" novalidate class="screen" style="gap:0.9rem">
+      <div class="field"><label for="fname">First name</label><input id="fname" autocomplete="given-name" value="${esc(state.name)}"></div>
+      <div class="field"><label for="femail">Email</label><input id="femail" type="email" autocomplete="email" value="${esc(state.email)}"></div>
+      <p class="err" id="err" role="alert"></p>
+      <div class="center"><button class="btn" type="submit">Show my result</button></div>
+      <p class="fine">I'll send you gentle homeschooling tips too. You can unsubscribe any time.</p>
+    </form>
+    <button class="back" id="back">&larr; Back to the last question</button>
+  `);
+  document.getElementById("back").onclick = () => { state.i = QUESTIONS.length - 1; question(); };
+  let leadSent = false; // one flag per rendered form = one Lead per submission
+  document.getElementById("f").onsubmit = async e => {
+    e.preventDefault();
+    if (leadSent) return;
+    const name = document.getElementById("fname").value.trim();
+    const email = document.getElementById("femail").value.trim();
+    const err = document.getElementById("err");
+    if (!name) { err.textContent = "Please add your first name."; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = "Please check your email address. It looks incomplete."; return; }
+    state.name = name; state.email = email;
+    leadSent = true;
+    const btn = e.target.querySelector("button[type=submit]");
+    if (btn) { btn.disabled = true; btn.textContent = "One moment..."; }
+    const ok = await sendLead(name, email);
+    if (ok) trackLead(); // Lead fires only after the email was saved to GHL successfully
+    result();            // the result screen always shows, even if saving failed
+  };
+}
+
+// Sends name, email and quiz result to the Netlify function, which creates the contact in GHL.
+// The GHL token never appears here. It lives in Netlify environment variables.
+async function sendLead(name, email) {
+  try {
+    const res = await fetch("/.netlify/functions/submit-lead", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name, email, result: RESULTS[tally()].name })
+    });
+    return res.ok;
+  } catch (_) { return false; }
+}
+
+// Meta Pixel: Lead. Called only after the email was saved successfully (see sendLead above).
+function trackLead() {
+  try {
+    if (typeof fbq === "function") fbq("track", "Lead", { content_name: "Which Homeschool Mama Are You quiz" });
+  } catch (_) { /* tracking must never block the result screen */ }
+}
+
+function tally() {
+  const score = { A: 0, B: 0, C: 0, D: 0 };
+  state.answers.forEach(t => score[t]++);
+  // ties go to the most recent answers, which tend to reflect what she wants most
+  let best = "A", top = -1;
+  ["A","B","C","D"].forEach(t => { if (score[t] > top) { top = score[t]; best = t; } });
+  const tied = Object.keys(score).filter(t => score[t] === top);
+  if (tied.length > 1) for (let k = state.answers.length - 1; k >= 0; k--) if (tied.includes(state.answers[k])) { best = state.answers[k]; break; }
+  return best;
+}
+
+function result() {
+  const R = RESULTS[tally()];
+  show(`
+    <div class="result-head">
+      <p class="eyebrow">${esc(state.name)}, your homeschool mama type is</p>
+      <h1 class="type-name" tabindex="-1" data-focus>${R.name}</h1>
+      <p class="sub">${R.sub}</p>
+    </div>
+    <div class="divider"></div>
+    <div class="block"><h3>What's going on for you</h3><p>${R.body}</p></div>
+    <div class="block"><h3>What you need most</h3><p>${R.need}</p></div>
+    <div class="block"><h3>Your next step</h3><p>Set up your Freedom Learning Plan in 5 days. It's a simple weekly structure that brings your children's deen and their learning together, sized for a busy wife and mother. That's exactly where we begin inside the membership.</p></div>
+    <section class="offer" aria-labelledby="offer-title">
+      <p class="eyebrow">Made for moms like you</p>
+      <div class="offer-img">
+        <svg viewBox="0 0 400 190" role="img" aria-label="A homeschool table with a stack of books, an open book and a cup of pencils" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="150" width="360" height="10" rx="5" fill="#E6D6C4"/>
+          <rect x="40" y="128" width="90" height="22" rx="3" fill="#6E1F31"/>
+          <rect x="48" y="135" width="74" height="2" fill="#F7E1E1"/>
+          <rect x="50" y="106" width="76" height="22" rx="3" fill="#E7B3B6"/>
+          <rect x="58" y="113" width="60" height="2" fill="#FFFBF6"/>
+          <rect x="44" y="86" width="82" height="20" rx="3" fill="#4E1422"/>
+          <rect x="52" y="92" width="66" height="2" fill="#E7B3B6"/>
+          <path d="M160 138 Q192 126 225 136 L225 90 Q192 80 160 92 Z" fill="#FFFBF6" stroke="#6E1F31" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M225 136 Q258 126 290 138 L290 92 Q258 80 225 90 Z" fill="#FFFBF6" stroke="#6E1F31" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M160 138 Q192 126 225 136 Q258 126 290 138 L290 148 Q258 138 225 146 Q192 138 160 148 Z" fill="#6E1F31"/>
+          <g stroke="#E2CFC2" stroke-width="2" stroke-linecap="round">
+            <line x1="172" y1="102" x2="214" y2="104"/><line x1="172" y1="111" x2="214" y2="113"/><line x1="172" y1="120" x2="214" y2="122"/>
+            <line x1="236" y1="104" x2="278" y2="102"/><line x1="236" y1="113" x2="278" y2="111"/><line x1="236" y1="122" x2="278" y2="120"/>
+          </g>
+          <g stroke-width="5" stroke-linecap="round">
+            <line x1="334" y1="116" x2="327" y2="90" stroke="#6E1F31"/>
+            <line x1="341" y1="116" x2="341" y2="84" stroke="#7A5E62"/>
+            <line x1="348" y1="116" x2="355" y2="92" stroke="#4E1422"/>
+          </g>
+          <rect x="324" y="114" width="34" height="36" rx="5" fill="#E7B3B6"/>
+          <rect x="324" y="126" width="34" height="3" fill="#FFFBF6"/>
+          <circle cx="150" cy="52" r="4" fill="#E7B3B6"/><circle cx="262" cy="46" r="5" fill="#E7B3B6"/><circle cx="214" cy="62" r="3" fill="#6E1F31"/><circle cx="310" cy="68" r="3" fill="#6E1F31"/>
+        </svg>
+      </div>
+      <h2 id="offer-title">The Beginner Homeschooling Muslim Mama</h2>
+      <ul>
+        <li>Beginner homeschooling templates, ready to fill in and use</li>
+        <li>The beginner homeschooling system that ties it all together</li>
+        <li>Monthly live workshops to ask questions and stay on track</li>
+      </ul>
+      <div class="price"><strong>Start your journey with a 7 day free trial</strong></div>
+      <a class="btn" href="${TRIAL_URL}" target="_blank" rel="noopener">Start my free 7-day trial</a>
+    </section>
+    <div class="restart"><button id="again">Retake the quiz</button></div>
+  `);
+  document.getElementById("again").onclick = () => { state.answers = []; state.i = 0; intro(); };
+}
+
+intro();
+</script>
+
+</body></html>
